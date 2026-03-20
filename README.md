@@ -1,2 +1,3 @@
-# mini-chat-app-1irh
-Automated issue comment bot repository
+# Mini Chat App 1Irh
+
+Automated issue comment bot repository.
